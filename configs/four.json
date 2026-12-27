@@ -1,0 +1,33 @@
+{
+  "data": "data/cm_year",
+  "output": "runs/four",
+  "split": "date",
+  "context": 10240,
+  "train_length": 256,
+  "batch": 4,
+  "width": 64,
+  "local": 64,
+  "updates": 4096,
+  "lr": 0.0006,
+  "seed": 127,
+  "threads": 2,
+  "solver_steps": 50,
+  "disc_epochs": 8,
+  "rollout_length": 512,
+  "rollout_origins": 55,
+  "rollout_paths": 2,
+  "retries": 12,
+  "models": [
+    "ddpm",
+    "flow",
+    "split20",
+    "atom"
+  ],
+  "target_set": "four",
+  "ddim_steps": 100,
+  "ddim_eta": 0,
+  "solver": "heun",
+  "sigma_max": 80.0,
+  "sigma_min": 0.002,
+  "clip": 6.0
+}

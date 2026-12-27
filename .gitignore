@@ -1,0 +1,35 @@
+# Local research artifacts
+/raw/
+/data/
+/runs/
+/reports/
+*.pt
+*.pth
+*.npz
+*.npy
+*.zip
+*.log
+*.tmp
+*.part
+
+# Python builds and environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Private and editor files
+.env
+.env.*
+*.pem
+.DS_Store
+.vscode/
+.idea/
